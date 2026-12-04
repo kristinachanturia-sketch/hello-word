@@ -1,1 +1,1 @@
-# hello-wor hello! i am starting this course and learning how to use GitHub
+# hello-world/ hello! i am starting this course and learning how to use GitHub
