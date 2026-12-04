@@ -1,1 +1,1 @@
-# hello-word
+# hello-wor hello! i am starting this course and learning how to use GitHub
